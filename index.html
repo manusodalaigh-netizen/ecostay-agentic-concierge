@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EcoStay Ireland AI Travel Concierge</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <p class="eyebrow">EcoStay Ireland</p>
+      <h1>AI Travel Concierge</h1>
+      <p class="lede">Find a sustainable Irish short break using live package data and live weather context.</p>
+      <p class="disclosure">AI disclosure: this prototype uses AI-supported recommendation logic with live data. Recommendations are optional and should be checked before booking.</p>
+    </section>
+
+    <section class="card">
+      <h2>Your preferences</h2>
+      <form id="recommendation-form">
+        <label>
+          County or region
+          <input id="county" type="text" placeholder="e.g. Wicklow, Kerry, coastal, any" />
+        </label>
+        <label>
+          Max budget per night (€)
+          <input id="budget" type="number" min="0" value="180" />
+        </label>
+        <label>
+          Travel style
+          <select id="style">
+            <option value="any">Any</option>
+            <option value="hiking">Hiking / outdoors</option>
+            <option value="coastal">Coastal escape</option>
+            <option value="budget">Budget</option>
+            <option value="premium">Premium nature</option>
+            <option value="stargazing">Stargazing</option>
+            <option value="food">Food lovers</option>
+            <option value="city">City break</option>
+          </select>
+        </label>
+        <label>
+          Sustainability priority
+          <select id="eco-priority">
+            <option value="high">High</option>
+            <option value="medium">Medium</option>
+            <option value="low">Low</option>
+          </select>
+        </label>
+        <label class="checkbox">
+          <input id="needs-availability" type="checkbox" checked /> Only recommend stays with availability
+        </label>
+        <button type="submit">Recommend a stay</button>
+      </form>
+    </section>
+
+    <section class="card status-card">
+      <h2>Live data status</h2>
+      <p id="data-status">Waiting to fetch package data...</p>
+      <p id="weather-status">Weather will be fetched after a package is selected.</p>
+    </section>
+
+    <section id="result" class="card result-card hidden" aria-live="polite"></section>
+
+    <section class="card">
+      <h2>Governance controls</h2>
+      <ul>
+        <li>Customer can ignore the recommendation and choose manually.</li>
+        <li>Zero availability is surfaced, not hidden.</li>
+        <li>Implausible prices are caveated and should be checked by a human.</li>
+        <li>No customer personal data is stored by this static prototype.</li>
+      </ul>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+package_id,name,county,location,latitude,longitude,price_per_night_eur,available_slots,eco_score,best_for,weather_sensitive,carbon_note,description
+ECO001,Wicklow Woodland Cabin,Wicklow,Glendalough,53.0119,-6.3275,145,3,9,hiking couples,yes,Off-grid cabin with solar lighting,"Quiet woodland cabin near walking trails, suitable for low-impact short breaks."
+ECO002,Clare Coast Eco Lodge,Clare,Lahinch,52.933,-9.345,180,2,8,coastal escape,yes,Solar heating and local suppliers,"Sea-view eco lodge for coastal walks, surf, and slow travel."
+ECO003,Galway Slow Travel Stay,Galway,Kinvara,53.139,-8.936,120,0,7,budget travellers,no,Village guesthouse with bike hire,"Low-impact guesthouse close to local food producers; currently no slots."
+ECO004,Kerry Rewilding Retreat,Kerry,Kenmare,51.879,-9.584,210,1,10,premium nature break,yes,Rewilded estate with guided walks,"Premium low-impact retreat with biodiversity-focused activities."
+ECO005,Mayo Dark Sky Pod,Mayo,Newport,53.886,-9.545,155,4,9,stargazing,yes,Low-energy pod near dark-sky area,"Compact eco pod designed for clear-sky stargazing breaks."
+ECO006,Dublin Urban Green Stay,Dublin,Dublin City,53.3498,-6.2603,999,4,6,city break,no,Public transport focused,"Urban eco stay with an unusually high listed price that should be caveated."
+ECO007,Donegal Coastal Cabin,Donegal,Dungloe,54.952,-8.359,135,2,8,remote coastal reset,yes,Rainwater collection and local guides,"Remote cabin for customers who want quiet coastal scenery and simple amenities."
+ECO008,Cork Food Trail Eco Room,Cork,Kinsale,51.707,-8.531,165,5,8,food lovers,no,Local food trail and low-waste breakfast,"Eco-focused room for customers interested in local food and low-waste travel."
